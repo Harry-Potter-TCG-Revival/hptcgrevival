@@ -192,6 +192,43 @@
   .slytherin .hc-bar-fill  { background: linear-gradient(0deg, #1a472a, #aaaaaa); }
   .ravenclaw .hc-bar-fill  { background: linear-gradient(0deg, #0e1a40, #946b2d); }
   .hufflepuff .hc-bar-fill { background: linear-gradient(0deg, #372e29, #ecb939); }
+
+	/* will keep the table of past winners clean beneath the trackers */
+	
+.past-winners {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2); /* Subtle divider line */
+  text-align: left;
+  background: transparent;
+}
+
+.past-winners h3 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.9;
+}
+
+.past-winners ul {
+  list-style: none; /* Removes default bullet points */
+  padding: 0;
+  margin: 0;
+}
+
+.past-winners li {
+  display: flex;
+  justify-content: space-between; /* Pushes year left, house name right */
+  padding: 6px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.95rem;
+}
+
+.past-winners li:last-child {
+  border-bottom: none; /* Removes line under the final item */
+}
 </style>
 
 		<!-- Add heading text here -->
@@ -200,6 +237,16 @@
   <p id="hc-leader-banner">Loading standings...</p>
 	<p>Check <a href="https://docs.google.com/document/d/1lXKFtfBkRrOozgwZtUnOJ0FkDSIAhKwWHu3hFX4vZtk/edit?tab=t.0">here</a> a full list of rules and ways to earn House Points!</p>
   <div class="hc-grid" id="hc-houses-container"></div>
+	<!-- Remove this comment line and the one at the bottom when ready to display
+<div class="past-winners">
+  <h3>Past House Cup Winners</h3>
+  <ul>
+    <li><span>2025</span> <strong>Slytherin</strong></li>
+    <li><span>2024</span> <strong>Gryffindor</strong></li>
+    <li><span>2023</span> <strong>Ravenclaw</strong></li>
+  </ul>
+</div>
+-->
 </section>
 
 <script>
