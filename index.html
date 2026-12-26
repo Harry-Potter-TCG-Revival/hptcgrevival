@@ -233,9 +233,15 @@
             : `${leaders.map(h => h.name).join(' and ')} are tied for the lead with ${maxPoints} points!`;
         }
 
-        const scaleMax = Math.max(maxPoints, 1);
+		  // Unhide these 3 lines and hide the same 3 below to set bars to be a max of whatever House has the most points.
+        // const scaleMax = Math.max(maxPoints, 1);
+        // container.innerHTML = houses.map(house => {
+          // const barHeight = (house.points / scaleMax) * 100;
+			
+        const GOAL_POINTS = 250;
         container.innerHTML = houses.map(house => {
-          const barHeight = (house.points / scaleMax) * 100;
+          const barHeight = Math.min((house.points / GOAL_POINTS) * 100, 100);
+			
           return `
             <div class="hc-card ${house.id}">
               <h3 class="hc-name">${house.name}</h3>
