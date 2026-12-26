@@ -46,6 +46,157 @@
 				}
 			</style>
 
+
+		<!-- House Points tracker -->
+			<!-- ================= HOUSE CUP TRACKER START ================= -->
+			<!-- ================= HOUSE CUP TRACKER START ================= -->
+			<!-- ================= HOUSE CUP TRACKER START ================= -->
+<style>
+  #hc-wrapper {
+    width: 80%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 1.5rem;
+    background: rgba(18, 19, 26, 0.92);
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    color: #f4f1ea;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    text-align: center;
+  }
+
+  #hc-wrapper h2 {
+    color: #d4af37;
+    font-size: 2rem;
+    margin: 0 0 0.35rem 0;
+  }
+
+  #hc-leader-banner {
+    font-size: 1.05rem;
+    color: #cfd3e6;
+    font-style: italic;
+    margin: 0 0 1.25rem 0;
+  }
+
+  .hc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .hc-card {
+    background: #1c1e29;
+    border-radius: 10px;
+    padding: 1.1rem;
+    border-top: 6px solid transparent;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+
+  .hc-card.gryffindor { border-top-color: #740001; }
+  .hc-card.slytherin  { border-top-color: #1a472a; }
+  .hc-card.ravenclaw  { border-top-color: #0e1a40; }
+  .hc-card.hufflepuff { border-top-color: #ecb939; }
+
+  .hc-name {
+    font-size: 1.35rem;
+    margin: 0;
+    color: #f4f1ea;
+  }
+
+  .hc-score {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin: 0.35rem 0;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  .hc-bar-bg {
+    width: 100%;
+    height: 12px;
+    background: #2b2e3d;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 0.75rem;
+  }
+
+  .hc-bar-fill {
+    height: 100%;
+    width: 0%;
+    transition: width 0.5s ease;
+  }
+
+  .gryffindor .hc-bar-fill { background: linear-gradient(90deg, #740001, #eeba30); }
+  .slytherin .hc-bar-fill  { background: linear-gradient(90deg, #1a472a, #aaaaaa); }
+  .ravenclaw .hc-bar-fill  { background: linear-gradient(90deg, #0e1a40, #946b2d); }
+  .hufflepuff .hc-bar-fill { background: linear-gradient(90deg, #372e29, #ecb939); }
+</style>
+
+<section id="hc-wrapper">
+  <h2>House Cup Standings</h2>
+  <p id="hc-leader-banner">Loading standings...</p>
+  <div class="hc-grid" id="hc-houses-container"></div>
+</section>
+
+<script>
+  (function () {
+    const houseMeta = [
+      { id: 'gryffindor', name: 'Gryffindor' },
+      { id: 'slytherin',  name: 'Slytherin' },
+      { id: 'ravenclaw',  name: 'Ravenclaw' },
+      { id: 'hufflepuff', name: 'Hufflepuff' }
+    ];
+
+    async function loadHouseCupScores() {
+      const banner = document.getElementById('hc-leader-banner');
+      const container = document.getElementById('hc-houses-container');
+
+      try {
+        const response = await fetch(`points.json?t=${Date.now()}`);
+        if (!response.ok) throw new Error('points.json not found');
+        const scores = await response.json();
+
+        const houses = houseMeta.map(h => ({
+          ...h,
+          points: Number(scores[h.id]) || 0
+        }));
+
+        const maxPoints = Math.max(...houses.map(h => h.points));
+
+        if (maxPoints === 0) {
+          banner.textContent = 'No house points have been awarded yet this season.';
+        } else {
+          const leaders = houses.filter(h => h.points === maxPoints);
+          banner.textContent = leaders.length === 1
+            ? `${leaders[0].name} is in the lead with ${maxPoints} points!`
+            : `${leaders.map(h => h.name).join(' and ')} are tied for the lead with ${maxPoints} points!`;
+        }
+
+        const scaleMax = Math.max(maxPoints, 1);
+        container.innerHTML = houses.map(house => {
+          const barWidth = (house.points / scaleMax) * 100;
+          return `
+            <div class="hc-card ${house.id}">
+              <h3 class="hc-name">${house.name}</h3>
+              <div class="hc-score">${house.points}</div>
+              <div class="hc-bar-bg">
+                <div class="hc-bar-fill" style="width: ${barWidth}%"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch (err) {
+        banner.textContent = 'House Cup standings unavailable right now.';
+      }
+    }
+
+    loadHouseCupScores();
+  })();
+</script>
+			<!-- ================= HOUSE CUP TRACKER END ================= -->
+			<!-- ================= HOUSE CUP TRACKER END ================= -->
+			<!-- ================= HOUSE CUP TRACKER END ================= -->
+
+			
 		<!-- events table --------------------------------------------->
 		<!------------------------------------------------------------->
 		<!------------------------------------------------------------>
