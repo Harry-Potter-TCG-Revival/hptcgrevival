@@ -125,18 +125,29 @@
     margin: 0 0 1.25rem 0;
   }
 
+  /* 1. Forces all 4 houses onto a single row */
   .hc-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 1rem;
+  }
+
+  /* Optional: stacks 2x2 on narrow phone screens so text doesn't squish */
+  @media (max-width: 650px) {
+    .hc-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
 
   .hc-card {
     background: #1c1e29;
     border-radius: 10px;
-    padding: 1.1rem;
+    padding: 1.1rem 0.75rem;
     border-top: 6px solid transparent;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   .hc-card.gryffindor { border-top-color: #740001; }
@@ -145,37 +156,41 @@
   .hc-card.hufflepuff { border-top-color: #ecb939; }
 
   .hc-name {
-    font-size: 1.35rem;
+    font-size: 1.3rem;
     margin: 0;
     color: #f4f1ea;
   }
 
   .hc-score {
-    font-size: 2.8rem;
+    font-size: 2.5rem;
     font-weight: bold;
-    margin: 0.35rem 0;
+    margin: 0.35rem 0 0.75rem 0;
     font-family: system-ui, -apple-system, sans-serif;
   }
 
+  /* 2. Vertical bar container (fills from bottom to top) */
   .hc-bar-bg {
-    width: 100%;
-    height: 12px;
+    width: 36px;
+    height: 150px;
     background: #2b2e3d;
-    border-radius: 6px;
+    border: 1px solid #3f4358;
+    border-radius: 18px;
     overflow: hidden;
-    margin-top: 0.75rem;
+    display: flex;
+    align-items: flex-end;
+    margin-top: auto;
   }
 
   .hc-bar-fill {
-    height: 100%;
-    width: 0%;
-    transition: width 0.5s ease;
+    width: 100%;
+    height: 0%;
+    transition: height 0.5s ease;
   }
 
-  .gryffindor .hc-bar-fill { background: linear-gradient(90deg, #740001, #eeba30); }
-  .slytherin .hc-bar-fill  { background: linear-gradient(90deg, #1a472a, #aaaaaa); }
-  .ravenclaw .hc-bar-fill  { background: linear-gradient(90deg, #0e1a40, #946b2d); }
-  .hufflepuff .hc-bar-fill { background: linear-gradient(90deg, #372e29, #ecb939); }
+  .gryffindor .hc-bar-fill { background: linear-gradient(0deg, #740001, #eeba30); }
+  .slytherin .hc-bar-fill  { background: linear-gradient(0deg, #1a472a, #aaaaaa); }
+  .ravenclaw .hc-bar-fill  { background: linear-gradient(0deg, #0e1a40, #946b2d); }
+  .hufflepuff .hc-bar-fill { background: linear-gradient(0deg, #372e29, #ecb939); }
 </style>
 
 <section id="hc-wrapper">
@@ -220,13 +235,13 @@
 
         const scaleMax = Math.max(maxPoints, 1);
         container.innerHTML = houses.map(house => {
-          const barWidth = (house.points / scaleMax) * 100;
+          const barHeight = (house.points / scaleMax) * 100;
           return `
             <div class="hc-card ${house.id}">
               <h3 class="hc-name">${house.name}</h3>
               <div class="hc-score">${house.points}</div>
               <div class="hc-bar-bg">
-                <div class="hc-bar-fill" style="width: ${barWidth}%"></div>
+                <div class="hc-bar-fill" style="height: ${barHeight}%"></div>
               </div>
             </div>
           `;
