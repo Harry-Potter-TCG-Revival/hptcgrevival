@@ -1,6 +1,133 @@
 {
   "revival": [
     {
+      "char": "Professor Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "Tenured professor gambles away life savings. Regrets decision.",
+      "rank": "1st",
+      "url": " ",
+      "lessons": [
+        "c",
+        "q",
+        "p",
+        "t"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "fawkeswolf"
+    },
+    {
+      "char": "Rowena Ravenclaw",
+      "charSet": "HAH",
+      "deck": "Abraxan Trick",
+      "rank": "2nd",
+      "url": " ",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Griffin"
+    },
+    {
+      "char": "Armando Dippet",
+      "charSet": "HOS",
+      "deck": "Every One Get in The Car Now! Pretty eyes V3",
+      "rank": "3rd",
+      "url": " ",
+      "lessons": [
+        "p"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Morph"
+    },
+    {
+      "char": "Cedric, Hogwarts Champion",
+      "charSet": "TT",
+      "deck": "Cedric, Sports Master",
+      "rank": "4th",
+      "url": " ",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Fleur, Beauxbatons Champion",
+      "charSet": "TT",
+      "deck": "Fleur's Marauders",
+      "rank": "5th",
+      "url": " ",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Sammy"
+    },
+    {
+      "char": "Fleur, Beauxbatons Champion",
+      "charSet": "TT",
+      "deck": "Unleash the Webs",
+      "rank": "6th",
+      "url": " ",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Gio"
+    },
+    {
+      "char": "Albus Dumbledore",
+      "charSet": "AAH",
+      "deck": "Old Headmaster, Who's Had Too Many Potions, Demands Passwords",
+      "rank": "7th",
+      "url": " ",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Yaakov"
+    },
+    {
+      "char": "Albus Dumbledore",
+      "charSet": "AAH",
+      "deck": "ziggoo",
+      "rank": "8th",
+      "url": " ",
+      "lessons": [
+        "c"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Alex"
+    },
+    {
+      "char": "Lynch, Irish Seeker",
+      "charSet": "QWF",
+      "deck": "Seeker? I hardly know her!`",
+      "rank": "9th",
+      "url": " ",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "Dec2026",
+      "eventSet": "TT",
+      "player": "Drew"
+    },
+    {
       "char": "Hermione, S.P.E.W. Founder",
       "charSet": "GOF",
       "deck": "The Mist",
