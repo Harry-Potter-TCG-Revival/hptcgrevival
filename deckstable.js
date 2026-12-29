@@ -76,3 +76,32 @@ function myFunction() {
     } 
   }
 }
+
+async function loadDecks() {
+  const res = await fetch('decks.json');
+  const data = await res.json();
+
+  renderRows(data.revival, 'revival-body');
+  renderRows(data.classic, 'classic-body');
+}
+
+function renderRows(list, tbodyId) {
+  const tbody = document.getElementById(tbodyId);
+  if (!tbody || !list) return;
+
+  tbody.innerHTML = list.map(d => {
+    const icons = d.lessons.map(l => `<img src="images/lesson${l}.png" style="width:20px">`).join('');
+    const rank = d.rank ? ` (${d.rank})` : '';
+    const setTag = d.eventSet ? `<br><i>${d.eventSet}</i>` : '';
+    return `<tr>
+      <td><b>${d.char}</b> <i>(${d.charSet})</i></td>
+      <td><a href="${d.url}">${d.deck}</a>${rank}</td>
+      <td>${icons}</td>
+      <td><b>${d.event}</b>${setTag}</td>
+      <td>${d.player}</td>
+    </tr>`;
+  }).join('');
+}
+
+document.addEventListener('DOMContentLoaded', loadDecks);
+
