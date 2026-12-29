@@ -1,0 +1,2812 @@
+{
+  "revival": [
+    {
+      "char": "Hermione, S.P.E.W. Founder",
+      "charSet": "GOF",
+      "deck": "The Mist",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.dx6x696vpkw9",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Griffin"
+    },
+    {
+      "char": "Hermione, Yule Debutante",
+      "charSet": "TT",
+      "deck": "Love Shack",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.dnqwed3l9qc9",
+      "lessons": [
+        "f",
+        "c",
+        "p",
+        "q",
+        "t"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Steven"
+    },
+    {
+      "char": "Neville Longbottom",
+      "charSet": "QC",
+      "deck": "Teenage magician chases missing pet through school grounds, stumbles into live Quidditch match sans equipment.",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.ej1xwmtei2",
+      "lessons": [
+        "f",
+        "p",
+        "q"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Ben"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Draco's Cane",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.kzjqe464cz5y",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Sammy"
+    },
+    {
+      "char": "Professor Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "SMACK!!",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.9k1tauwynund",
+      "lessons": [
+        "c",
+        "q",
+        "t"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Carter"
+    },
+    {
+      "char": "Hermione, S.P.E.W. Founder (The Fat Lady)",
+      "charSet": "GOF",
+      "deck": "character select",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.cn2fy9hvwz5l",
+      "lessons": [
+        "p"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Gio"
+    },
+    {
+      "char": "Albus Dumbledore",
+      "charSet": "AAH",
+      "deck": "Dumbledore Cheats",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.gfs0ebb9fg1u",
+      "lessons": [
+        "t",
+        "q"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Weatherby",
+      "charSet": "GOF",
+      "deck": "Back On My Shenanigans",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.tgdabea3yr6o",
+      "lessons": [
+        "c",
+        "t",
+        "q"
+      ],
+      "event": "Sept2026",
+      "eventSet": "TT",
+      "player": "Drew"
+    },
+    {
+      "char": "Hermione, S.P.E.W. Founder (+ Sir Cadogan)",
+      "charSet": "GOF",
+      "deck": "Azkaban Cadogan",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.442ss6u5lwyb",
+      "lessons": [
+        "f",
+        "p"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "!Morph"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Bumphing",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.jz7z1r46408w",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Sammy"
+    },
+    {
+      "char": "Professor Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "It Costs Less",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.j023pp7n7pfh",
+      "lessons": [
+        "c",
+        "q",
+        "t"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Carter"
+    },
+    {
+      "char": "Marcus Flint",
+      "charSet": "QC",
+      "deck": "Locked In a Loop",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.xrrf5reyw8kq",
+      "lessons": [
+        "c"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Armando Dippet",
+      "charSet": "HOS",
+      "deck": "Drippet",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.7n5gkwv029h7",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Nickie"
+    },
+    {
+      "char": "Weatherby",
+      "charSet": "GOF",
+      "deck": "We Snuck in ALL the Weasleys",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.tldl15r6wljt",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Drew"
+    },
+    {
+      "char": "Colin Creevey",
+      "charSet": "COS",
+      "deck": "Hopelessly infatuated paparazzi intern hunts prey at mind-numbingly slow Quidditch finals. Confuses boredom for chemistry",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.am2zupjhn0g6",
+      "lessons": [
+        "c",
+        "p",
+        "q"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Ben"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Why it's always you 3?",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.l524o4lubxvc",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "April2026",
+      "eventSet": "LM1",
+      "player": "Emmanuel"
+    },
+    {
+      "char": "Lynch, Irish Seeker",
+      "charSet": "GOF",
+      "deck": "Lynch Plays Dirty",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.y58hc7howkbf",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "Griffin"
+    },
+    {
+      "char": "Professor Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "Tenured professor gambles away life savings. Regrets decision.",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.87393qjnrbzu",
+      "lessons": [
+        "c",
+        "p",
+        "q",
+        "t"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "Ben"
+    },
+    {
+      "char": "Lynch Irish Seeker",
+      "charSet": "QWF",
+      "deck": "Ban Through The Arch",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.6lxpc2fsboo9",
+      "lessons": [
+        "q"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "!Morph"
+    },
+    {
+      "char": "Albus Dumbledore",
+      "charSet": "AAH",
+      "deck": "Dumbledore Quidditch Player",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.izeev2l0h3kh",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "Sammy"
+    },
+    {
+      "char": "Weatherby",
+      "charSet": "GOF",
+      "deck": "Weatherby's Trip to Romania",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.neyei4enad4f",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "Drew"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Only YOU can prevent stories",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.rijllnphqj9",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "Nick"
+    },
+    {
+      "char": "Prof. Sybill Trelawney",
+      "charSet": "POA",
+      "deck": "Trelawney's Rigged Quidditch Matches",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1JCE2biRrLmNtKTdi17plBIeyFb0l6mamyBa4lnc9kyk/edit?tab=t.qiyennm58f0b",
+      "lessons": [
+        "p",
+        "q"
+      ],
+      "event": "Feb2026",
+      "eventSet": "QWF",
+      "player": "Kenny"
+    },
+    {
+      "char": "Hermione, S.P.E.W. (+ Sir Cadogan)",
+      "charSet": "GOF",
+      "deck": "Cadogan's Trip to Azkaban",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.rmam8ohyye27",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "!Morph"
+    },
+    {
+      "char": "Alastor Moody",
+      "charSet": "GOF",
+      "deck": "Creatures 4 Free",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.enixlfyzfa93",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Griffin"
+    },
+    {
+      "char": "Ludo Bagman",
+      "charSet": "QWF",
+      "deck": "Ludo's Big Payoff",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.jm5qsdvd2va",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Anchovy, Barnacle, and Mantis Shrimp crash prom night riding a stolen Roomba.",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.jwk7jc3om0xi",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Ben"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "F&G Shenanigans",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.bumnh1xvjpyj",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Carter"
+    },
+    {
+      "char": "Armando Dippet",
+      "charSet": "HOS",
+      "deck": "Dippet 5/3/2 Seeker",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.70v6l3xzb4um",
+      "lessons": [
+        "q"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Drew"
+    },
+    {
+      "char": "Arthur Weasley",
+      "charSet": "COS",
+      "deck": "Arthur Items",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.6lqtce28k5d2",
+      "lessons": [
+        "c"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Sammy"
+    },
+    {
+      "char": "Harry, Young Marauder",
+      "charSet": "POA",
+      "deck": "This really worms my tail",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.dgoph27dokqa",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Dec2025",
+      "eventSet": "QWF",
+      "player": "Nickie"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Creatures Hate Meta",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.xujtpjygq61b",
+      "lessons": [
+        "f",
+        "p",
+        "t"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "Sammy"
+    },
+    {
+      "char": "Lynch, Irish Seeker",
+      "charSet": "QWF",
+      "deck": "Lynch the Snitch",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.jtrhbp6jxlc4",
+      "lessons": [
+        "q"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "!Morph"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Kechipp and Musterd",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.ojz0rnqpm8wr",
+      "lessons": [
+        "f",
+        "p",
+        "t"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "foxwolf - Benjamin"
+    },
+    {
+      "char": "Molly Weasley",
+      "charSet": "COS",
+      "deck": "Clocking In",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.vdk8gwbku3a9",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "NICKIE"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Mug-Gonagall",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.m50ofogcbey4",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "scantrell24 (Steven)"
+    },
+    {
+      "char": "Professor Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "You're a Muggle, Harry",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.qihi2k7vg7a1",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "Carter/coaxkia"
+    },
+    {
+      "char": "Professor Sybill Trelawney",
+      "charSet": "POA",
+      "deck": "Mars Opposite Saturn",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.z0clnbin77rn",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "Acrinos"
+    },
+    {
+      "char": "Weatherby",
+      "charSet": "GOF",
+      "deck": "What about Weatherby",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.tcmiplm0vd9z",
+      "lessons": [
+        "f",
+        "c",
+        "q"
+      ],
+      "event": "Sept2025",
+      "eventSet": "QWF",
+      "player": "drew"
+    },
+    {
+      "char": "Professor Severus Snape",
+      "charSet": "BS",
+      "deck": "Character Control",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.lun4mmo0moy6",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "Geldwin (Rhys A.)"
+    },
+    {
+      "char": "Marcus Flint",
+      "charSet": "QC",
+      "deck": "Locked in a Loop",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.7r3e8maw5jsr",
+      "lessons": [
+        "c"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "That One Deck I Cribbed Notes from Friz For",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.96lfibxxl8hj",
+      "lessons": [
+        "p"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "Huamin B."
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Balmy Holiday",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.w86f2tqa4cds",
+      "lessons": [
+        "f",
+        "p",
+        "t"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "foxwolf - Benjamin"
+    },
+    {
+      "char": "Professor Sybill Trelawney",
+      "charSet": "POA",
+      "deck": "Jupiter in Gemini",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.y650gtj2dfh1",
+      "lessons": [
+        "f",
+        "c",
+        "p"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "Acrinos"
+    },
+    {
+      "char": "Draco Malfoy, Slytheirn",
+      "charSet": "DA",
+      "deck": "Smashed the Bookshelf",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.e6a1k8ixzap1",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "NICKIE"
+    },
+    {
+      "char": "Draco Malfoy, Slytheirn",
+      "charSet": "DA",
+      "deck": "Draco Malfoy's Fanfiction",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.9lz0u5i4l3ow",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "drew"
+    },
+    {
+      "char": "Draco Malfoy, Slytheirn",
+      "charSet": "DA",
+      "deck": "Draco Bumphing",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.b34rntshjp3l",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "May2025",
+      "eventSet": "QWF",
+      "player": "Sammy"
+    },
+    {
+      "char": "Draco Malfoy, Slytheirn",
+      "charSet": "DA",
+      "deck": "DMS Potion Drop",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.9qjif6gzuyud",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "Justin (BDSaxx)"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Private Lessons",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.ls8rt3g0jli8",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "foxwolf - Benjamin"
+    },
+    {
+      "char": "Hermoine, S.P.E.W. Founder (+Sir Cadogan)",
+      "charSet": "GOF",
+      "deck": "Even Potions Can Be Good",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.kbgqh4rop0bf",
+      "lessons": [
+        "p"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "Griffin"
+    },
+    {
+      "char": "Professor Severus Snape",
+      "charSet": "BS",
+      "deck": "Character Control",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.p0q08o8uirat",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "Geldwin (Rhys A.)"
+    },
+    {
+      "char": "Professor Sybill Trelawney",
+      "charSet": "POA",
+      "deck": "Pluto Hits Aquarius",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.me6s4xrvv4ko",
+      "lessons": [
+        "f",
+        "c",
+        "p"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "Acrinos"
+    },
+    {
+      "char": "Madame Olympe Maxime",
+      "charSet": "gof",
+      "deck": "Please guess...",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.r0ojmc9zrojw",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "jonathans"
+    },
+    {
+      "char": "Molly Weasley",
+      "charSet": "COS",
+      "deck": "Family Time",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.r9ysb88vcdgb",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "NICKIE"
+    },
+    {
+      "char": "Angelina Johnson",
+      "charSet": "AAH",
+      "deck": "Angelina's Match",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/18lyptlTYIaVQ7ulSwxJzyKzvJEBEsOB8unyh3oz4O48/edit?tab=t.qq1cy9nyf0qi",
+      "lessons": [
+        "p",
+        "q"
+      ],
+      "event": "Feb2025",
+      "eventSet": "GOF",
+      "player": "Sammy"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Inheriting Hagrid's Unique Corridor",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.tlkrm3s3w98",
+      "lessons": [
+        "f",
+        "p",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "foxwolf - Benjamin"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Smack!",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.5eld6w80cts1",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Self Damage Aggro",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.h367rx1v9qvr",
+      "lessons": [
+        "f",
+        "q",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "Huamin B."
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Flying McGonagall",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.ahomn8xweyq",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "Sammy"
+    },
+    {
+      "char": "Professor Filius Flitwick",
+      "charSet": "BS",
+      "deck": "Dumbshit",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.p9ayl7mlj4fa",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "Nicola (Friz)"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid Theme Deck",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.fh05qq89g7md",
+      "lessons": [
+        "f"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "JanG"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Tempo Creatures",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.qovi0bxzpnof",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "Justin (BDSaxx)"
+    },
+    {
+      "char": "Molly Weasley",
+      "charSet": "COS",
+      "deck": "Molly and Her Grandfather-In-Law's Clock",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.8djdrc67wh8z",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Dec2024",
+      "eventSet": "GOF",
+      "player": "drew"
+    },
+    {
+      "char": "Hermione, S.P.E.W. Founder (+The Fat Lady)",
+      "charSet": "GOF",
+      "deck": "Oliver, S.P.E.W. Captain",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.rvb3vpc3lxzi",
+      "lessons": [
+        "p"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "jonathans"
+    },
+    {
+      "char": "Professor Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "Master Lockdown",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.2rh7fhhi0mgv",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Nicola (Friz)"
+    },
+    {
+      "char": "Hermione, S.P.E.W. Founder (+Rubeus Hagrid)",
+      "charSet": "GOF",
+      "deck": "Spider symphony",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.ybeg7qegyu54",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "!Morph"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Bumphing Items",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.eiowigx65iu4",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Kenneth S."
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's lovely creatures",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.ovyy75qtoeif",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "JanG"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Carson the Doggo",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.mw9qw315za0k",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "foxwolf - Benjamin"
+    },
+    {
+      "char": "Armando Dippet",
+      "charSet": "HOS",
+      "deck": "Dippet's Unique Class Photo",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.npgqq4oifqva",
+      "lessons": [
+        "f",
+        "p",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "drew"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "F&G Adventures",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.mtr7rfxwq23u",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Carter/coaxkia"
+    },
+    {
+      "char": "Arthur Weasley",
+      "charSet": "COS",
+      "deck": "Broken Arthur",
+      "rank": "9th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.tlez0zvj5tuk",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Justin (BDSaxx)"
+    },
+    {
+      "char": "Igor Karkaroff",
+      "charSet": "GOF",
+      "deck": "Whispers from the Shrieking Shack",
+      "rank": "10th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.ybs0nyjbkyxr",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "NICKIE"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Creatures",
+      "rank": "11th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.lc7pn73vksa",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Dawson Leery"
+    },
+    {
+      "char": "Madame Olympe Maxime",
+      "charSet": "GOF",
+      "deck": "Olympe Control",
+      "rank": "12th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.rnknybnz5o5t",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Geldwin (Rhys A.)"
+    },
+    {
+      "char": "Prof. Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "Station OTK",
+      "rank": "13th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.lq9otkxkmye9",
+      "lessons": [
+        "c",
+        "q",
+        "t"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Huamin B."
+    },
+    {
+      "char": "Professor Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Owls & Dragons",
+      "rank": "14th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.3wg7sd8lqwba",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Ren's Collectibles (Shea P.)"
+    },
+    {
+      "char": "Professor Filius Flitwick",
+      "charSet": "BS",
+      "deck": "Let the Tables Hit the Floor!",
+      "rank": "15th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.plv5ialo2rdc",
+      "lessons": [
+        "c"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Deanoh"
+    },
+    {
+      "char": "Professor Filius Flitwick",
+      "charSet": "BS",
+      "deck": "Flitwick Loves Candy",
+      "rank": "16th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.lf09l8gjarne",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Nov2024",
+      "eventSet": "GOF",
+      "player": "Vak"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Hair2 (aka Seamus Characters)",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.luy4lqjmfw0h",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Huamin"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "FnG Lesson Destruction",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.wrnf5c7cownb",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Rhys"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Gnome Control",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.exe1tpnawlxr",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Finn"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Willy Willits",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.wiuw4lksmi49",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Ben"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Wand Shop Drink",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.vqxmjrg0wjr2",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Jan"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Draco changes Arthur",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.dmdt6mdi4dxe",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Friz"
+    },
+    {
+      "char": "Helga Hufflepuff",
+      "charSet": "HAH",
+      "deck": "Helga Kitchen Control",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.ftz9bg1zhleg",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Nick"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Seamus's Exploding Snap",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.hsq87ffmf0hc",
+      "lessons": [
+        "c",
+        "q",
+        "t"
+      ],
+      "event": "May2023",
+      "eventSet": "HAH",
+      "player": "Drew"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Creature Lesson Destruction",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.59e3bob7fxlp",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "bridgeman7773"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Fred & George Adventure-Creature Control",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.vk0993s1roy9",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "Carter/Coaxkia"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall VTJ Combo",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.6kg76tknf5i6",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "JanG"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Draco Bulgeye Combo",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.79g9nngxcypo",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "Syraphym"
+    },
+    {
+      "char": "Arthur Weasley",
+      "charSet": "COS",
+      "deck": "Arthur's Broken Item",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.trnefgxi1h2v",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "bdsaxx"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Finnigan's Match Combo",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.yhda9jpdyf1f",
+      "lessons": [
+        "p",
+        "q"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "Lostrian"
+    },
+    {
+      "char": "Harry, Young Marauder",
+      "charSet": "EOTP",
+      "deck": "Marauder Shenanigans",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.f2gtsl3xjepl",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "nickieeatsalot"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Creature",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.kxl2qbo0mmpi",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "fey_fanny"
+    },
+    {
+      "char": "Salazar Slytherin",
+      "charSet": "HAH",
+      "deck": "Salazar Big Charms",
+      "rank": "9th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.xwvy06elr3kk",
+      "lessons": [
+        "c"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "Geldwin"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Seamus's Spiral Dive",
+      "rank": "10th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.nw38itips7pg",
+      "lessons": [
+        "c",
+        "q",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "Drew"
+    },
+    {
+      "char": "Hermione, Overworked Student",
+      "charSet": "EOTP",
+      "deck": "Overworked Creatures",
+      "rank": "11th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.3h6ra7lbjfdr",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "rubogra90"
+    },
+    {
+      "char": "Walden MacNair",
+      "charSet": "EOTP",
+      "deck": "MacNair's Good Stuff",
+      "rank": "12th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.vhtz76dvcnh2",
+      "lessons": [
+        "f",
+        "p",
+        "q",
+        "t"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "foxwolf"
+    },
+    {
+      "char": "Prof. Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "Flitwick's Candy",
+      "rank": "13th",
+      "url": "https://docs.google.com/document/d/1eSMeUZIjHadC6vrg04tdXeC-us9zxGKtNrLHOslSRrk/edit?tab=t.6ye26co6s695",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "Feb2023",
+      "eventSet": "HAH",
+      "player": "Nicola (Friz)"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Fred & George Adventure Control",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.aur9wf7rmzrk",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Carter"
+    },
+    {
+      "char": "Arthur Weasley",
+      "charSet": "COS",
+      "deck": "Broken Arthur",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.3tkuxaf17f1b",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Justin"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall's Spells",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.w0ph45jdvgvl",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "JanG"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall's Creatures",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.otnat4i6a7a5",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Fanny"
+    },
+    {
+      "char": "Prof. Flitwick, Charms Master",
+      "charSet": "EOTP",
+      "deck": "Flitwick's Charms",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.x5yz0lfivpib",
+      "lessons": [
+        "c"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Nicola"
+    },
+    {
+      "char": "Hermione, Overworked Student",
+      "charSet": "EOTP",
+      "deck": "Hermione's Overworked Creatures",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.f8tj8halbvr",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Rhys"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Fred & George's Adventuring Creatures",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.j6c5o2pwf0le",
+      "lessons": [
+        "f",
+        "p"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Nick"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Draco's Broken Items",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.ubddrgduumw4",
+      "lessons": [
+        "c",
+        "q",
+        "t"
+      ],
+      "event": "Nov2023",
+      "eventSet": "EOTP",
+      "player": "Drew"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Control/Creatures",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.hd67f1yamjc1",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Finn"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Creature Cooridor",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.xfdg05ddgobu",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Friz"
+    },
+    {
+      "char": "Arthur Weasley",
+      "charSet": "COS",
+      "deck": "Broken Arthur",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.gr9hqdjrgsod",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Justin"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Draco's Owl Items",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.ts6hr5a8rv3d",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Chris A."
+    },
+    {
+      "char": "Fred & George, Beaters",
+      "charSet": "POA",
+      "deck": "Twin's Items",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.u3dunn9izvmw",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Rhys"
+    },
+    {
+      "char": "Angelina Johnsonv",
+      "charSet": "AAH",
+      "deck": "Johnson's Match",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.c62qt4skfdsk",
+      "lessons": [
+        "q"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Drew"
+    },
+    {
+      "char": "Albus Dumbledore",
+      "charSet": "AAH",
+      "deck": "Dumbledore Control",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.uchwukws6u2t",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Carter"
+    },
+    {
+      "char": "Hermione Granger",
+      "charSet": "BS",
+      "deck": "Decklist",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1f0gyyL2IYHhn85Jv4iorUyb2J0EV8Xf_xhr5gR1Hpwg/edit?tab=t.pxrzqgp4pg8",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "TMarch2023",
+      "eventSet": "SOH",
+      "player": "Bruno"
+    },
+    {
+      "char": "Professor Filius Flitwick",
+      "charSet": "BS",
+      "deck": "Dumb Stuff",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.tmv9j14vb265",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "March2022",
+      "eventSet": "POA",
+      "player": "Friz"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Interestin' Creatures",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.6kn3fm5bcol0",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "March2022",
+      "eventSet": "POA",
+      "player": "Michael C."
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "VTJ Items",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.89poioekr996",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "March2022",
+      "eventSet": "POA",
+      "player": "Rhys"
+    },
+    {
+      "char": "Angelina Johnson",
+      "charSet": "AAH",
+      "deck": "Quidditch-Creatures",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.7wmf01i162mq",
+      "lessons": [
+        "q"
+      ],
+      "event": "March2022",
+      "eventSet": "POA",
+      "player": "Michael P."
+    },
+    {
+      "char": "Sirius Black",
+      "charSet": "POA",
+      "deck": "Control",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.s65tjwurk3ss",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "March2022",
+      "eventSet": "POA",
+      "player": "Red"
+    },
+    {
+      "char": "Professor Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Owl Tribal",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.mfk4w2qs58e9",
+      "lessons": [
+        "f"
+      ],
+      "event": "March2022",
+      "eventSet": "POA",
+      "player": "Douglas C."
+    },
+    {
+      "char": "Hannah Abbott (BS)",
+      "charSet": "BS",
+      "deck": "VTJ Control",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.7t4r8gaedge5",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "BraidsMamma"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Character Snuffling Combo",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.ia8hwsi3bn7f",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "mdiaz1"
+    },
+    {
+      "char": "Madam Rolanda Hooch",
+      "charSet": "QC",
+      "deck": "Hooch's Creatures",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.df24ehr9as0q",
+      "lessons": [
+        "f",
+        "q",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "M1nutemanRen"
+    },
+    {
+      "char": "Harry Triumphant",
+      "charSet": "AAH",
+      "deck": "Adventure Control",
+      "rank": "4th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.bvk77qsa17se",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "lostrian"
+    },
+    {
+      "char": "Hermione Granger",
+      "charSet": "BS",
+      "deck": "Hermione's Big Creatures",
+      "rank": "5th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.1x8l4mgnkpra",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "lebkoslav"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "VTJ Items",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.96ci41d5o8ej",
+      "lessons": [
+        "p"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "bboy duba 95"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Quidditch-Owl Items",
+      "rank": "7th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.dozk4ncmwdqg",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "elder"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Creature Aggro",
+      "rank": "8th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.99npbstj0f2q",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "hadhayosh"
+    },
+    {
+      "char": "Prof. Severus Snape",
+      "charSet": "BS",
+      "deck": "Character Control",
+      "rank": "9th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.hxoq2tfjscv",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "parker"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Creature Aggro",
+      "rank": "10th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.vxneggl7mr7a",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "elvisthegamecollector"
+    },
+    {
+      "char": "Angelina Johnson",
+      "charSet": "AAH",
+      "deck": "Quidditch Aggro",
+      "rank": "11th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.1hcvjrbyj484",
+      "lessons": [
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "geldwin"
+    },
+    {
+      "char": "Professor Filius Flitwick",
+      "charSet": "BS",
+      "deck": "Charms Creatures",
+      "rank": "12th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.dteb2yqwytua",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "johann"
+    },
+    {
+      "char": "Madam Rolanda Hooch",
+      "charSet": "QC",
+      "deck": "4-Color Aggro",
+      "rank": "13th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.l8wjhroc2jwm",
+      "lessons": [
+        "f",
+        "c",
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "gregster297"
+    },
+    {
+      "char": "Arthur Weasley",
+      "charSet": "COS",
+      "deck": "Quidditch-Transfiguration Items",
+      "rank": "14th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.exa4dg7jo2i6",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "Ken_the_human"
+    },
+    {
+      "char": "Professor Filius Flitwick",
+      "charSet": "BS",
+      "deck": "Dumb Stuff",
+      "rank": "15th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.fasdmw2k3jka",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "tydeFriz"
+    },
+    {
+      "char": "Oliver Wood",
+      "charSet": "QC",
+      "deck": "Quidditch Aggro",
+      "rank": "16th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.7o5aexm7omd5",
+      "lessons": [
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "urawizard"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Characters VTJ",
+      "rank": "17th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.d4zvwdxixbs9",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "Brian1996"
+    },
+    {
+      "char": "Professor Gilderoy Lockhart",
+      "charSet": "HOS",
+      "deck": "Hand Control Creatures",
+      "rank": "18th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.o486qhkta3lx",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "goldensun"
+    },
+    {
+      "char": "Armando Dippet",
+      "charSet": "HOS",
+      "deck": "House Tribal",
+      "rank": "19th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.pe1kj721m89i",
+      "lessons": [
+        "f",
+        "p"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "sammy"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Big Quidditch Spells",
+      "rank": "20th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.k7a7vwnxasxq",
+      "lessons": [
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "slugman"
+    },
+    {
+      "char": "Armando Dippet",
+      "charSet": "HOS",
+      "deck": "House Tribal",
+      "rank": "21st",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.muzkgdqwdhzo",
+      "lessons": [
+        "f",
+        "p"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "Bruno Rago"
+    },
+    {
+      "char": "Madam Rolanda Hooch",
+      "charSet": "QC",
+      "deck": "Quidditch Good Stuff",
+      "rank": "22nd",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.2tc01ee0whgh",
+      "lessons": [
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "abtsilence"
+    },
+    {
+      "char": "Madam Promfrey",
+      "charSet": "AAH",
+      "deck": "Creatures",
+      "rank": "23rd",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.z69ck7gly5t8",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "donovanj.durfee"
+    },
+    {
+      "char": "Katie Bell",
+      "charSet": "HOS",
+      "deck": "Quidditch",
+      "rank": "24th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.l3ba546aef26",
+      "lessons": [
+        "q"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "hent0076"
+    },
+    {
+      "char": "Madam Rolanda Hooch",
+      "charSet": "QC",
+      "deck": "Quidditch-Transfiguration Control",
+      "rank": "25th",
+      "url": "https://docs.google.com/document/d/1B6T5Vcs7VGsKtnXINHixptuaTV6zRdI3-NYK1nvDRow/edit?tab=t.u9toiid4sybe",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "May2021",
+      "eventSet": "HOS",
+      "player": "daneoid"
+    },
+    {
+      "char": "Madam Rosmerta (SOH)",
+      "charSet": "SOH",
+      "deck": "Merta's Healing Brew",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.nw2spc9xahja",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "SOH",
+      "player": "Sammy"
+    },
+    {
+      "char": "Albus Dumbledore",
+      "charSet": "AAH",
+      "deck": "Dumbledore's Control",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.y4q2wnq4n1cy",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "SOH",
+      "player": "Carter/coaxkia"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin (DA)",
+      "charSet": "DA",
+      "deck": "Malfoy's Quidditch/Potion Items",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.43qz7220s3qo",
+      "lessons": [
+        "p",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "SOH",
+      "player": "tydeFriz"
+    },
+    {
+      "char": "Fred and George, Beaters",
+      "charSet": "POA",
+      "deck": "Beaters' Items",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.st6wnd3p3a5d",
+      "lessons": [
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "SOH",
+      "player": "Drew"
+    },
+    {
+      "char": "Fred and George, Beaters",
+      "charSet": "POA",
+      "deck": "Beaters' Transfiguration Items",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.6lg6diemfv1z",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "SOH",
+      "player": "Sammy"
+    },
+    {
+      "char": "Angelina Johnson",
+      "charSet": "AAH",
+      "deck": "Angelina's Charms Match",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.fpunxd2jpf1d",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "Barbosa_Tardin"
+    },
+    {
+      "char": "Prof. Gilderoy Lockhart",
+      "charSet": "HOS",
+      "deck": "Lockhart's Charms Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.5t6kpf3hgne1",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "Sammy"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Pets",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.cy8xh4dx43x9",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "elvisthegamecollector"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Pets",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.egf083rh8lzn",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "Parker"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Pets",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.pli7d8q39f66",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "Carter/coaxkia"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Pets",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.m2bys3ivpjox",
+      "lessons": [
+        "f"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "fedorov"
+    },
+    {
+      "char": "Prof. Rubeus Hagrid",
+      "charSet": "POA",
+      "deck": "Hagrid's Pets",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.y1mq3kdx4bpm",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "Sammy"
+    },
+    {
+      "char": "Sirius Black",
+      "charSet": "POA",
+      "deck": "Sirius Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.d7pfzim92ju3",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "POA",
+      "player": "fedorov"
+    },
+    {
+      "char": "Prof. Gilderoy Lockhart",
+      "charSet": "HOS",
+      "deck": "Lockhart's Transfiguration Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.1mh3zfrg1pmj",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "Sammy"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall's Big Control",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.tm03inq5vsez",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "lebkoslav"
+    },
+    {
+      "char": "Prof. Severus Snape",
+      "charSet": "BS",
+      "deck": "Snape's Bulgeye",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.6yqtjadtlycc",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "lebkoslav"
+    },
+    {
+      "char": "Prof. Severus Snape",
+      "charSet": "BS",
+      "deck": "Snape's Quidditch Charms",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.xw4puu7ul1tr",
+      "lessons": [
+        "c",
+        "p",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "Sanmmy"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Seamus Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.kprrwo7e0xeg",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "mdiaz1"
+    },
+    {
+      "char": "Angelina Jonhson",
+      "charSet": "AAH",
+      "deck": "Angelina's Riding the Centaur Match",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.8vssv03o908e",
+      "lessons": [
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "hadhayosh"
+    },
+    {
+      "char": "Angelina Jonhson",
+      "charSet": "AAH",
+      "deck": "Angelina's Transfiguration Match",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.26ei4a6toi8b",
+      "lessons": [
+        "q",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "pesh021"
+    },
+    {
+      "char": "Colin Creevey",
+      "charSet": "COS",
+      "deck": "Colin's Draw",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.ivzen69qkluj",
+      "lessons": [
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "lostrian"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Draco's Items",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.utae4570q3lw",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "tydePriz"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Malfoy's Characters",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.kvyapiniie44",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "hadhayosh"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Malfoy's Bigger Items",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.2ca1l3btroip",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "Sammy"
+    },
+    {
+      "char": "Draco Malfoy, Slytherin",
+      "charSet": "DA",
+      "deck": "Malfoy's Potion Items",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.udqzqh3vev9a",
+      "lessons": [
+        "p"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "tydeFriz"
+    },
+    {
+      "char": "Harry Potter",
+      "charSet": "BS",
+      "deck": "Harry's Potionfiguration",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.288x0r2v5wg1",
+      "lessons": [
+        "p",
+        "q",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "lostian"
+    },
+    {
+      "char": "Harry Triumphant",
+      "charSet": "AAH",
+      "deck": "Harry's Control",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.60yo9d64x8vy",
+      "lessons": [
+        "f",
+        "c"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "lostian"
+    },
+    {
+      "char": "Hermione Granger",
+      "charSet": "BS",
+      "deck": "Hermione's Big Potions",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.su8f5qx8wq16",
+      "lessons": [
+        "p"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "Sammy"
+    },
+    {
+      "char": "Lee Jordan",
+      "charSet": "DA",
+      "deck": "Lee's Cheering",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.tg7jf5h6urke",
+      "lessons": [
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "Stefan"
+    },
+    {
+      "char": "Madam Hooch",
+      "charSet": "QC",
+      "deck": "Hooch's Game",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.v17swl2sagom",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "elvisthegamecollector"
+    },
+    {
+      "char": "Prof. Gilderoy Lockhart",
+      "charSet": "HOS",
+      "deck": "Lockhart's Quidditch Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/13945W6z0GttryN8Aa1Bl3RBAVCv5CyQYA6TfcgiZIgo/edit?tab=t.azjmdookailk",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "HOS",
+      "player": "Stefan"
+    }
+  ],
+  "classic": [
+    {
+      "char": "Draco Malfoy",
+      "charSet": "BS",
+      "deck": "Malfoy Creature Aggro",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.cbvafry5b1x4",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "Lostrian"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Adventure Snuffling Combo",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.vpvwzx4dscmq",
+      "lessons": [
+        "c",
+        "p"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "Stefan"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Adventure Match",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.w4c1voa31or9",
+      "lessons": [
+        "p",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "Lostrian"
+    },
+    {
+      "char": "Ginny Weasley",
+      "charSet": "COS",
+      "deck": "Snuffling Combo",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.l0kmbsf34eqa",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "mdiaz"
+    },
+    {
+      "char": "Hannah Abbott",
+      "charSet": "BS",
+      "deck": "Charms Match",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.k7npbqtn3fdj",
+      "lessons": [
+        "c",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "elder"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.984l5j2etdjo",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "elvisthegamecollector"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.srx4dl4h3fi6",
+      "lessons": [
+        "f",
+        "c",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "Sammy"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.vv6jkhuhn1lj",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "Parker"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.zca91j1gvkfc",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "FRANKIEFRIDAY"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall VTJ",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.6cybr8t0wo4w",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "FRANKIEFRIDAY"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "McGonagall Match Creatures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.qy7zkfdoo1jj",
+      "lessons": [
+        "f",
+        "q"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "Stefan"
+    },
+    {
+      "char": "Ron Weasley",
+      "charSet": "BS",
+      "deck": "Ron Snuffling Combo",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.b82f4zk4evy9",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "FRANKIEFRIDAY"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Seamus VTJ",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.yt82ztjivyoz",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "mdiaz"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Seamus Creature Adventure Control",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.x3eqqt9v562j",
+      "lessons": [
+        "f"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "FRANKIEFRIDAY"
+    },
+    {
+      "char": "Seamus Finnigan",
+      "charSet": "QC",
+      "deck": "Seamus VTJ Adventures",
+      "rank": "",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.j8x9zst2002b",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "WW",
+      "eventSet": "Classic",
+      "player": "mdiaz1"
+    },
+    {
+      "char": "Ron Weasley",
+      "charSet": "BS",
+      "deck": "Character-Control VTJ",
+      "rank": "1st",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.tuh1rolkwh5t",
+      "lessons": [
+        "p",
+        "t"
+      ],
+      "event": "June2022",
+      "eventSet": "Classic",
+      "player": "Parker"
+    },
+    {
+      "char": "Ron Weasley",
+      "charSet": "BS",
+      "deck": "Character Control",
+      "rank": "2nd",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.nsuq0dj8u7e5",
+      "lessons": [
+        "c",
+        "p",
+        "t"
+      ],
+      "event": "June2022",
+      "eventSet": "Classic",
+      "player": "Geldwin"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Adventure Control - Creatures",
+      "rank": "3rd",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.yvjrlft4p6mw",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "June2022",
+      "eventSet": "Classic",
+      "player": "Hadroncollision"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Adventure Control - Craeture Aggro",
+      "rank": "4th - tie",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.4ed386atdrd6",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "June2022",
+      "eventSet": "Classic",
+      "player": "coaxkia"
+    },
+    {
+      "char": "Fred & George Weasley",
+      "charSet": "QC",
+      "deck": "Adventure Control",
+      "rank": "4th - tie",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.xy900qm42lkr",
+      "lessons": [
+        "c",
+        "t"
+      ],
+      "event": "June2022",
+      "eventSet": "Classic",
+      "player": "Lostrian"
+    },
+    {
+      "char": "Prof. Minerva McGonagall",
+      "charSet": "QC",
+      "deck": "Creatures",
+      "rank": "6th",
+      "url": "https://docs.google.com/document/d/1KAFYZYbH4WK0HR5AQIy8nBseBTclcgrIjaraJz9S93o/edit?tab=t.ioiu7vu5qu7g",
+      "lessons": [
+        "f",
+        "t"
+      ],
+      "event": "June2022",
+      "eventSet": "Classic",
+      "player": "RandalfTheGrey"
+    }
+  ]
+}
